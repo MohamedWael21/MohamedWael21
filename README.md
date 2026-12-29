@@ -20,7 +20,7 @@ Focused on improving my software engineering skills and building interesting pro
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:mohame171819@gmail.com" target="_blank">
+<a href="mailto:mohamedwael.dev.eg@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 

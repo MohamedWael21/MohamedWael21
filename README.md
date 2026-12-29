@@ -16,6 +16,10 @@ Focused on improving my software engineering skills and building interesting pro
 
 <div align="center">
 
+<a href="https://YOUR_PORTFOLIO_URL" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/mohamedwael27/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -36,7 +40,7 @@ Focused on improving my software engineering skills and building interesting pro
 
 <p align="left">
 
-🎓 BCE Graduate in Computer Engineering <br>
+🎓 Computer Science and Artificial Intelligence Graduate – Cairo University <br>
 💻 Full Stack Developer specializing in MERN Stack & Next.js <br>
 🚀 Focused on improving my engineering skills and building interesting projects <br>
 📚 Interested in scalable applications, modern UI, and great developer experience
